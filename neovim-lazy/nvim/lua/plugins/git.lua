@@ -29,7 +29,7 @@ return {
 			numhl = true,
 			word_diff = true,
 			current_line_blame_opts = {
-				virt_text_pos = "overlay",
+				virt_text_pos = "eol",
 			},
 			on_attach = function(bufnr)
 				local gitsigns = require("gitsigns")

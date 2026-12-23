@@ -99,14 +99,14 @@ autocmd("FileType", {
 	end,
 })
 
-autocmd("WinResized", {
-	pattern = "*",
-	callback = function()
-		if vim.env.TMUX then
-			vim.opt.laststatus = 0
-		end
-	end,
-})
+-- autocmd("WinResized", {
+-- 	pattern = "*",
+-- 	callback = function()
+-- 		if vim.env.TMUX then
+-- 			vim.opt.laststatus = 0
+-- 		end
+-- 	end,
+-- })
 
 autocmd("LspAttach", {
 	callback = function(args)

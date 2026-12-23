@@ -61,7 +61,7 @@ return {
 				},
 			},
 			quickfile = { enabled = true },
-			animate = { enabled = true },
+			animate = { enabled = false },
 			scope = { enabled = true },
 			statuscolumn = { enabled = true },
 			words = { enabled = true },
@@ -556,6 +556,13 @@ return {
 			},
 			{
 				"<leader>sn",
+				function()
+					Snacks.notifier.show_history()
+				end,
+				desc = "Snacks Notification History",
+			},
+			{
+				"<leader>sN",
 				function()
 					Snacks.picker.files({ cwd = vim.fn.stdpath("config") })
 				end,

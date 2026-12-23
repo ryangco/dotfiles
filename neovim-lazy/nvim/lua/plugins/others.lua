@@ -71,5 +71,5 @@ return {
 			end, { desc = "Toggle Screen[K]ey" })
 		end,
 	},
-	{ "vimpostor/vim-tpipeline" },
+	-- { "vimpostor/vim-tpipeline" },
 }

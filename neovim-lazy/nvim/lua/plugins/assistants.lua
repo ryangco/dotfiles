@@ -57,9 +57,9 @@ return {
 		},
 		opts = {
 			interactions = {
-				inline = { adapter = { name = "opencode_zen", model = "kimi-k2.6" } },
-				cmd = { adapter = { name = "opencode_zen", model = "kimi-k2.6" } },
-				chat = { adapter = { name = "opencode_zen", model = "kimi-k2.6" } },
+				inline = { adapter = { name = "opencode_zen", model = "deepseek-v4.1-flash" } },
+				cmd = { adapter = { name = "opencode_zen", model = "deepseek-v4.1-flash" } },
+				chat = { adapter = { name = "opencode_zen", model = "deepseek-v4.1-flash" } },
 				cli = {
 					agent = "claude_code",
 					agents = {
@@ -100,7 +100,7 @@ return {
 							},
 							schema = {
 								model = {
-									default = "kimi-k2.6",
+									default = "deepseek-v4.1-flash",
 								},
 							},
 						})
@@ -129,7 +129,7 @@ return {
 						dir_to_save = vim.fn.stdpath("data") .. "/codecompanion_chats.json",
 						title_generation_opts = {
 							adapter = "opencode_zen",
-							model = "big-pickle",
+							model = "deepseek-v4.1-flash",
 							refresh_every_n_prompts = 5,
 							-- max_refreshes = 3,
 							format_title = function(original_title)
@@ -148,7 +148,7 @@ return {
 						summary = {
 							generation_opts = {
 								adapter = "opencode_zen",
-								model = "big-pickle",
+								model = "deepseek-v4.1-flash",
 							},
 						},
 					},

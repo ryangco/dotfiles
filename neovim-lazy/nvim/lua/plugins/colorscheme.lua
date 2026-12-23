@@ -33,7 +33,7 @@ return {
 	},
 	{
 		"ryangco/github-nvim-theme",
-		lazy = true,
+		-- lazy = true,
 		config = function()
 			require("github-theme").setup({})
 		end,
